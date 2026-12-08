@@ -46,7 +46,7 @@
 
 **Начальные материалы:**
 
-- [Титульный лист](https://nevmenandr.github.io/commentarii/articles/tomus1_titulus.html)
+- [Титульный лист](https://nevmenandr.github.io/commentarii/articles/tomus1/tomus1_titulus.html)
 - [Посвящение Петру II](https://nevmenandr.github.io/commentarii/articles/tomus1/tomus1_dedicatio.html) (Христиан Гольдбах)
 - [Предисловие](https://nevmenandr.github.io/commentarii/articles/tomus1/tomus1_praefatio.html) (Христиан Гольдбах)
 - [Оглавление тома](https://nevmenandr.github.io/commentarii/articles/tomus1/tomus1_index.html) (*Index Commentariorum*)
